@@ -1,5 +1,4 @@
 {% set name = "fenicsx-pulse" %}
-{% set python_min = "3.10" %}
 {% set version = "0.13.1" %}
 
 package:
