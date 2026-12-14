@@ -1,5 +1,5 @@
 {% set name = "fenicsx-pulse" %}
-{% set version = "0.13.2" %}
+{% set version = "0.14.0" %}
 
 package:
   name: "{{ name|lower }}"
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/fenicsx_pulse-{{ version }}.tar.gz
-  sha256: 9c117423539089165830db84ec6ba6b6e9f840dae5ac6dda6b12d2daa5ae5c9e
+  sha256: 6120d5a5674ce0e1e2f94e02f6bfefbffd356db8d84a661378b033452a9b4c9c
 
 build:
   number: 0
